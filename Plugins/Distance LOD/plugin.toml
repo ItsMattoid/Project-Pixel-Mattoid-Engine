@@ -1,0 +1,6 @@
+name = "Distance LOD"
+version = "1.0.0"
+description = "LOD cubes: their colour shows their level of detail, by how far the camera is, in Studio and in the game."
+author = "Mattoid"
+# Also runs in the game, on each player's client, where the camera is.
+game = "client"

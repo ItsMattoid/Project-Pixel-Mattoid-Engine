@@ -1,0 +1,6 @@
+name = "Path Rider"
+version = "1.0.0"
+description = "Lay out smooth paths with PathPoints; PathRiders ride them in the game (moving platforms, trains, patrols)."
+author = "Mattoid"
+# Also runs in the game, on the server, which moves the riders for everyone.
+game = "server"
