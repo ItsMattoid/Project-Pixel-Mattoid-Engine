@@ -103,7 +103,7 @@ if plugin then
 	local ChangeHistoryService = game:GetService("ChangeHistoryService")
 	local Selection = game:GetService("Selection")
 	local toolbar = plugin:CreateToolbar("Path Rider")
-	local adding = toolbar:CreateButton("AddPoints", "Click surfaces to add points to the path", "", "Path Points")
+	local adding = toolbar:CreateButton("AddPoints", "Click surfaces to add points to the path", "Assets/Icon.png", "Path Points")
 	local widget = plugin:CreateWidget("PathRider", "Path Rider")
 	widget:AddText("Path", "Path", plugin:GetSetting("Path") or "Main")
 	widget:AddSlider("Height", "Height above the surface", 0, 20, plugin:GetSetting("Height") or 3, 0.5)
