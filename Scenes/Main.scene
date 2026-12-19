@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [100.778015, 21.300589, 40.559467, 0.32939535, 0.49648955, 0.21105109, -0.7748899]
+      "CFrame": [82.5128, 11.954161, 51.9831, 0.14546493, -0.81989044, -0.23870212, -0.49964076]
     }
   }, {
     "id": 3,
@@ -1628,6 +1628,14 @@
     "name": "init",
     "properties": {
       "Source": "Plugins/Distance LOD/init.luau"
+    }
+  }, {
+    "id": 552,
+    "parent": 9,
+    "class": "ModuleScript",
+    "name": "init",
+    "properties": {
+      "Source": "Plugins/Path Rider/init.luau"
     }
   }, {
     "id": 10,
