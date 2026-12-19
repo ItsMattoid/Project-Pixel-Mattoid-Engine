@@ -1639,10 +1639,7 @@
     "id": 546,
     "parent": 9,
     "class": "ModuleScript",
-    "name": "init",
-    "properties": {
-      "Source": "Plugins/SceneSmith/init.luau"
-    }
+    "name": "init"
   }, {
     "id": 10,
     "class": "ServerScriptService"
