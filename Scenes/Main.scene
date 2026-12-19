@@ -99,6 +99,7 @@
     "parent": 506,
     "class": "Texture",
     "properties": {
+      "ColorMap": "15b4638289d759c966f5754bc46654e7",
       "Face": "Top"
     }
   }, {
