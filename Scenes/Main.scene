@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [-37.41766, 17.179003, 32.53116, 0.27662778, -0.17057326, -0.049963426, -0.9443969]
+      "CFrame": [-26.460752, 21.91892, 27.092646, 0.36511207, -0.4567271, -0.21303746, -0.78275704]
     }
   }, {
     "id": 3,
@@ -1528,6 +1528,66 @@
     "properties": {
       "CFrame": [34.54716, 9.125, 0.9832659, 0.9702958, 0.0, 0.0, 0.2419219]
     }
+  }, {
+    "id": 531,
+    "parent": 1,
+    "class": "Part",
+    "name": "PathRider",
+    "properties": {
+      "CFrame": [-47.614582, -1.0, 5.223856, 0.0, 0.0, 0.0, 1.0]
+    },
+    "attributes": {
+      "Offset": {
+        "Number": 0.0
+      },
+      "Path": {
+        "String": "Main"
+      },
+      "Speed": {
+        "Number": 12.0
+      }
+    },
+    "tags": ["PathRider"]
+  }, {
+    "id": 532,
+    "parent": 1,
+    "class": "Part",
+    "name": "PathRider",
+    "properties": {
+      "CFrame": [-47.614582, -1.0, 37.973854, 0.0, 0.0, 0.0, 1.0]
+    },
+    "attributes": {
+      "Offset": {
+        "Number": 0.0
+      },
+      "Path": {
+        "String": "Main"
+      },
+      "Speed": {
+        "Number": 12.0
+      }
+    },
+    "tags": ["PathRider"]
+  }, {
+    "id": 533,
+    "parent": 1,
+    "class": "Part",
+    "name": "PathRider",
+    "properties": {
+      "CFrame": [-72.36458, -1.0, 51.348854, 0.0, 0.0, 0.0, 1.0]
+    },
+    "attributes": {
+      "Offset": {
+        "Number": 0.0
+      },
+      "Path": {
+        "String": "Main"
+      },
+      "Speed": {
+        "Number": 12.0
+      }
+    },
+    "tags": ["PathRider"]
   }, {
     "id": 5,
     "class": "Players"
