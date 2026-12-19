@@ -32,6 +32,8 @@ widget:AddButton("AlignMin", "Align to minimum")
 widget:AddButton("AlignCenter", "Align to center")
 widget:AddButton("AlignMax", "Align to maximum")
 
+widget:AddChoice()
+
 widget:AddDropdown("DistributeAxis", "Distribution axis", {
 	"X",
 	"Y",
