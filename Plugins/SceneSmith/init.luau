@@ -22,7 +22,7 @@ local widget = plugin:CreateWidget("SceneSmith", "SceneSmith")
 widget:AddToggle("GridSnap", "Enable grid snapping", plugin:GetSetting("GridSnap") == true)
 widget:AddSlider("GridSize", "Grid size", 0.1, 16, plugin:GetSetting("GridSize") or 1, 0.1)
 
-widget:AddChoice(("AlignAxis", "Alignment axis", {
+widget:AddChoice("AlignAxis", "Alignment axis", {
 	"X",
 	"Y",
 	"Z"
