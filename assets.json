@@ -46,6 +46,7 @@
     "Assets/UAL1_Standard.glb": {"id": "ea62d49a1a05efecdbdd12306d269a11", "size": 7618436, "crc32": 3251622807, "added": 1797126524},
     "Fonts/Inter.ttf": {"id": "8ece70b94624d04c12311212f1ab0f47", "size": 876576, "crc32": 321817288, "added": 1797126382},
     "Fonts/OFL-Inter.txt": {"id": "2b2c41a13e5abf25c9eda261ff805740", "size": 4377, "crc32": 2088167093, "added": 1797126382},
+    "Plugins/SceneSmith/init.luau": {"id": "a90db1113ec726eca5cd8a49818aa52d", "size": 33, "crc32": 3969390711, "added": 1797659079},
     "Scenes/Main.scene": {"id": "c5ad55458f0188e4d2277e765bd0ff6c", "size": 102389, "crc32": 2112458685, "added": 1797126382},
     "Scripts/Animate.client.luau": {"id": "47707fb71e699572eb7cfe4e0d704ccb", "size": 6871, "crc32": 63860607, "added": 1797126524},
     "Scripts/ColorSwap.server.luau": {"id": "f6544af2708699865ea964887c65d878", "size": 1025, "crc32": 3520317656, "added": 1797126524},

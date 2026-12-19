@@ -1630,6 +1630,14 @@
       "Source": "Plugins/Distance LOD/init.luau"
     }
   }, {
+    "id": 542,
+    "parent": 9,
+    "class": "ModuleScript",
+    "name": "init",
+    "properties": {
+      "Source": "Plugins/SceneSmith/init.luau"
+    }
+  }, {
     "id": 10,
     "class": "ServerScriptService"
   }, {
