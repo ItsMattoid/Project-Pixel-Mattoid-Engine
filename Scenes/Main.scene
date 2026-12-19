@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [-32.57816, 23.1919, -3.941448, 0.18959925, -0.7000701, -0.20164482, -0.6582502]
+      "CFrame": [-29.370386, 14.931525, 14.639507, 0.31604114, -0.574312, -0.25540096, -0.71067166]
     }
   }, {
     "id": 3,
@@ -1650,6 +1650,14 @@
     "name": "init",
     "properties": {
       "Source": "Plugins/SceneSmith/init.luau"
+    }
+  }, {
+    "id": 545,
+    "parent": 9,
+    "class": "ModuleScript",
+    "name": "init",
+    "properties": {
+      "Source": "Plugins/Path Rider/init.luau"
     }
   }, {
     "id": 10,
