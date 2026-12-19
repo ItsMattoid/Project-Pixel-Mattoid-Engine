@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [16.490602, 7.6327515, 45.72136, -0.09718023, -0.8338641, 0.15566558, -0.52057177]
+      "CFrame": [16.490602, 7.6327515, 45.72136, -0.1421179, -0.6780816, 0.1360817, -0.7081593]
     }
   }, {
     "id": 3,
@@ -1536,6 +1536,7 @@
     "class": "Lighting",
     "properties": {
       "Ambient": [0.5019608, 0.5019608, 0.5019608],
+      "ClockTime": 2.363623046874988,
       "FogColor": [0.8117647, 0.7176471, 0.5764706],
       "FogEnd": 1000.0,
       "OutdoorAmbient": [0.0, 0.0, 0.0],
@@ -1553,7 +1554,10 @@
   }, {
     "id": 492,
     "parent": 6,
-    "class": "DynamicSky"
+    "class": "DynamicSky",
+    "properties": {
+      "StarCount": 2478.006152343749
+    }
   }, {
     "id": 8,
     "class": "ReplicatedFirst"
