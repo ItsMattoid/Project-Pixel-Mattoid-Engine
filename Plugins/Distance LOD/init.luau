@@ -52,7 +52,7 @@ if plugin then
 	plugin:RegisterClass(TAG, "Part", DEFAULTS, "A cube whose colour shows its level of detail by camera distance.")
 	local toolbar = plugin:CreateToolbar("Distance LOD")
 	local rings = toolbar:CreateButton("ShowRings", "Show each LOD cube's near and far distances", "Assets/Icon.png", "LOD Rings")
-	local showRings = plugin:GetSetting("ShowRings") == true
+	local showRings = plugin:GetSetting("ShowRings") == 
 	rings:SetActive(showRings)
 	rings.Click:Connect(function()
 		showRings = not showRings
