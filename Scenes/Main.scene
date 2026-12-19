@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [-23.022211, 24.670395, 33.236988, 0.26475203, -0.53604376, -0.18177985, -0.7807173]
+      "CFrame": [-21.447666, 19.942024, 11.9708, 0.26475203, -0.53604376, -0.18177985, -0.7807173]
     }
   }, {
     "id": 3,
@@ -1707,6 +1707,31 @@
       },
       "Order": {
         "Number": 4.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
+  }, {
+    "id": 540,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 5",
+    "properties": {
+      "CFrame": [-45.654907, 5.000004, 2.9138107, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 5.0
       },
       "Path": {
         "String": "Main"
