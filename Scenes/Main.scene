@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [16.490602, 7.6327515, 45.72136, -0.085718386, -0.9032698, 0.21393064, -0.36192492]
+      "CFrame": [16.490602, 7.6327515, 45.72136, -0.108904846, -0.8536451, 0.19812497, -0.4692295]
     }
   }, {
     "id": 3,
@@ -1536,7 +1536,6 @@
     "class": "Lighting",
     "properties": {
       "Ambient": [0.5019608, 0.5019608, 0.5019608],
-      "ClockTime": 2.0908935546874803,
       "FogColor": [0.8117647, 0.7176471, 0.5764706],
       "FogEnd": 1000.0,
       "OutdoorAmbient": [0.0, 0.0, 0.0],
@@ -1554,13 +1553,7 @@
   }, {
     "id": 492,
     "parent": 6,
-    "class": "DynamicSky",
-    "properties": {
-      "MoonHaloSize": 0.6363281249999988,
-      "MoonHaloStrength": 6.545458984375001,
-      "MoonTextureId": "61a2c55f777b1908b70dcccfb501d33a",
-      "StarCount": 2503.62728515625
-    }
+    "class": "DynamicSky"
   }, {
     "id": 8,
     "class": "ReplicatedFirst"
