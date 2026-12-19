@@ -3,6 +3,8 @@ local widget = plugin:CreateWidget(
     "Interaction Kit"
 )
 
+plugin:Create
+
 widget:AddToggle(
     "Enabled",
     "Enable Interaction Kit",
