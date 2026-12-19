@@ -46,7 +46,7 @@
     "Assets/UAL1_Standard.glb": {"id": "ea62d49a1a05efecdbdd12306d269a11", "size": 7618436, "crc32": 3251622807, "added": 1797126524},
     "Fonts/Inter.ttf": {"id": "8ece70b94624d04c12311212f1ab0f47", "size": 876576, "crc32": 321817288, "added": 1797126382},
     "Fonts/OFL-Inter.txt": {"id": "2b2c41a13e5abf25c9eda261ff805740", "size": 4377, "crc32": 2088167093, "added": 1797126382},
-    "Plugins/Distance LOD/Icon.png": {"id": "8be76d4f82a53e74abe75cda225d4ce2", "size": 9059, "crc32": 4066720372, "added": 1797660505},
+    "Plugins/Distance LOD/Assets/Icon.png": {"id": "8be76d4f82a53e74abe75cda225d4ce2", "size": 9059, "crc32": 4066720372, "added": 1797660505},
     "Plugins/Distance LOD/init.luau": {"id": "69064797e163e0e6b391cf7c6115ff03", "size": 3062, "crc32": 4205907513, "added": 1797660485},
     "Plugins/Distance LOD/plugin.toml": {"id": "f8262b5f8b63b0a6e27121015c5f3a64", "size": 268, "crc32": 1519201278, "added": 1797660485},
     "Plugins/Path Rider/init.luau": {"id": "7e720d167d4652efdd79bed0bf87b8b7", "size": 7432, "crc32": 883298045, "added": 1797660485},
