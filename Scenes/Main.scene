@@ -1654,6 +1654,26 @@
     },
     "tags": ["PathPoint"]
   }, {
+    "id": 541,
+    "parent": 1,
+    "class": "Part",
+    "name": "PathRider",
+    "properties": {
+      "CFrame": [-30.942188, -1.0, 18.759323, 0.0, 0.0, 0.0, 1.0]
+    },
+    "attributes": {
+      "Offset": {
+        "Number": 0.0
+      },
+      "Path": {
+        "String": "Main"
+      },
+      "Speed": {
+        "Number": 12.0
+      }
+    },
+    "tags": ["PathRider"]
+  }, {
     "id": 5,
     "class": "Players"
   }, {
