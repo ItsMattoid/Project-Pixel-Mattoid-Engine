@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [-14.570339, 21.645409, 36.957195, 0.15442447, -0.6070747, -0.12176112, -0.76992714]
+      "CFrame": [-23.022211, 24.670395, 33.236988, 0.26475203, -0.53604376, -0.18177985, -0.7807173]
     }
   }, {
     "id": 3,
@@ -1588,6 +1588,131 @@
       }
     },
     "tags": ["PathRider"]
+  }, {
+    "id": 535,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 0",
+    "properties": {
+      "CFrame": [-46.13852, 1.5000038, 2.532238, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 0.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
+  }, {
+    "id": 536,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 1",
+    "properties": {
+      "CFrame": [-43.276886, 1.5, 15.047901, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 1.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
+  }, {
+    "id": 537,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 2",
+    "properties": {
+      "CFrame": [-47.53927, 1.5, 52.024334, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 2.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
+  }, {
+    "id": 538,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 3",
+    "properties": {
+      "CFrame": [-137.30061, 1.5, 67.8927, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 3.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
+  }, {
+    "id": 539,
+    "parent": 1,
+    "class": "Part",
+    "name": "Main 4",
+    "properties": {
+      "CFrame": [-160.62448, 1.5, -83.71294, 0.0, 0.0, 0.0, 1.0],
+      "CanCollide": false,
+      "Color": [0.3137255, 0.6666667, 1.0],
+      "Material": "Neon",
+      "Shape": "Ball",
+      "Size": [1.0, 1.0, 1.0]
+    },
+    "attributes": {
+      "Loop": {
+        "Bool": true
+      },
+      "Order": {
+        "Number": 4.0
+      },
+      "Path": {
+        "String": "Main"
+      }
+    },
+    "tags": ["PathPoint"]
   }, {
     "id": 5,
     "class": "Players"
