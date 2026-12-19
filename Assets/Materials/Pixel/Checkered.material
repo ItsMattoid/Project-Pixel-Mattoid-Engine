@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "roughness": 0.5,
+  "tile_size": 8.0,
+  "filter": "nearest",
+  "textures": {"color":"15b4638289d759c966f5754bc46654e7"}
+}

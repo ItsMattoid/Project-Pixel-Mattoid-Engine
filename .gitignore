@@ -1,0 +1,4 @@
+# Mattoid Studio's own files, local to each computer.
+.studio/backups/
+.studio/recovery/
+*.tmp

@@ -1,0 +1,9 @@
+format = 2
+
+[project]
+name = "Project Pixel"
+description = ""
+tags = []
+kind = "3d"
+start_scene = "Scenes/Main.scene"
+engine = "0.2"

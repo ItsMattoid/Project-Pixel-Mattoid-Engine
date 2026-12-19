@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "roughness": 1.0,
+  "tile_size": 8.0,
+  "uv_offset": [0.25,0.25],
+  "filter": "linear",
+  "textures": {"color":"52e0f30cbf4816c65bb959ef254bb2c7"}
+}
