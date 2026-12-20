@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [27.026417, 26.688805, 39.792557, -0.21747611, 0.31782997, 0.07514682, 0.9198051]
+      "CFrame": [7.395005, 19.978508, 30.254122, -0.083174564, -0.9162414, -0.29367235, 0.25950003]
     }
   }, {
     "id": 3,
@@ -123,6 +123,27 @@
       "Material": "4c6ececbabd580a1a137e5af0ac87c7d",
       "ResampleMode": "Pixelated"
     }
+  }, {
+    "id": 543,
+    "parent": 529,
+    "class": "Sound",
+    "name": "among-us-role-reveal-sound",
+    "properties": {
+      "CFrame": [7.999998, 4.995782, -3.0046997, 0.0, -0.40673664, 0.0, 0.9135454],
+      "Looped": true,
+      "Playing": true,
+      "RollOffMaxDistance": 41.486480712890625,
+      "SoundId": "2c07b90aed282bdd9e6472993f6df3d3",
+      "Volume": 271.2843505859375
+    }
+  }, {
+    "id": 544,
+    "parent": 543,
+    "class": "EchoSoundEffect"
+  }, {
+    "id": 545,
+    "parent": 543,
+    "class": "DistortionSoundEffect"
   }, {
     "id": 265,
     "parent": 488,

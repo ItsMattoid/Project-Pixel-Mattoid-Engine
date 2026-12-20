@@ -60,6 +60,7 @@
     "Scripts/Spin.client.luau": {"id": "0d7590b733df4e09a85b19696b1a65dc", "size": 284, "crc32": 2219731638, "added": 1797728077},
     "Scripts/ThirdPersonController.client.luau": {"id": "ce2beec3366ce92946a1298c18285984", "size": 6570, "crc32": 3514432630, "added": 1797126524},
     "Tongue 2.jpg": {"id": "d512c379f06827621d71ecba6fd484f2", "size": 20637, "crc32": 3925161081, "added": 1797728321},
-    "Tongue.jpg": {"id": "fc8ce539f8bf34ca91e5efb638ec6be3", "size": 17340, "crc32": 1460839256, "added": 1797728257}
+    "Tongue.jpg": {"id": "fc8ce539f8bf34ca91e5efb638ec6be3", "size": 17340, "crc32": 1460839256, "added": 1797728257},
+    "among-us-role-reveal-sound.mp3": {"id": "2c07b90aed282bdd9e6472993f6df3d3", "size": 99894, "crc32": 1989181077, "added": 1797729038}
   }
 }
