@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [5.4996448, 25.613115, 76.24091, 0.33905798, 0.6092869, 0.32277742, -0.64001864]
+      "CFrame": [27.91974, 5.1700134, 64.5276, -0.00086238974, -0.99885714, 0.019807223, -0.043489397]
     }
   }, {
     "id": 3,
@@ -111,6 +111,13 @@
     "name": "Spin",
     "properties": {
       "Source": "Scripts/Spin.client.luau"
+    }
+  }, {
+    "id": 536,
+    "parent": 529,
+    "class": "Decal",
+    "properties": {
+      "ColorMap": "d512c379f06827621d71ecba6fd484f2"
     }
   }, {
     "id": 265,
