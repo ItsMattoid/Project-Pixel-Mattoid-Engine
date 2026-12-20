@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [48.91387, 17.46318, 23.606289, 0.23132305, -0.47026825, -0.12922674, -0.8418063]
+      "CFrame": [19.747673, 11.882284, 3.9318573, -0.11516609, -0.7774559, -0.14922088, 0.60002697]
     }
   }, {
     "id": 3,
@@ -95,60 +95,6 @@
       "Size": [16.0, 1.0, 16.0]
     }
   }, {
-    "id": 529,
-    "parent": 488,
-    "class": "Part",
-    "properties": {
-      "CFrame": [29.371708, 4.191375, 78.12616, 0.0, 0.40673664, 0.0, 0.9135454],
-      "Color": [1.0, 1.0, 1.0],
-      "Material": "eb434889a70c22dc8d5a801e0763ce67",
-      "Size": [16.0, 11.38275, 10.519321]
-    }
-  }, {
-    "id": 532,
-    "parent": 529,
-    "class": "LocalScript",
-    "name": "Spin",
-    "properties": {
-      "Source": "Scripts/Spin.client.luau"
-    }
-  }, {
-    "id": 536,
-    "parent": 529,
-    "class": "Decal",
-    "properties": {
-      "ColorMap": "d512c379f06827621d71ecba6fd484f2",
-      "EmissiveMap": "d512c379f06827621d71ecba6fd484f2",
-      "EmissiveStrength": 94.15566406249998,
-      "Material": "4c6ececbabd580a1a137e5af0ac87c7d",
-      "ResampleMode": "Pixelated"
-    }
-  }, {
-    "id": 543,
-    "parent": 529,
-    "class": "Sound",
-    "name": "among-us-role-reveal-sound",
-    "properties": {
-      "CFrame": [7.999998, 4.995782, -3.0046997, 0.0, -0.40673664, 0.0, 0.9135454],
-      "Looped": true,
-      "Playing": true,
-      "RollOffMaxDistance": 41.486480712890625,
-      "SoundId": "2c07b90aed282bdd9e6472993f6df3d3",
-      "Volume": 12.75999755859374
-    }
-  }, {
-    "id": 544,
-    "parent": 543,
-    "class": "EchoSoundEffect"
-  }, {
-    "id": 545,
-    "parent": 543,
-    "class": "DistortionSoundEffect",
-    "properties": {
-      "Level": 1.0,
-      "Priority": 40
-    }
-  }, {
     "id": 265,
     "parent": 488,
     "class": "Part",
@@ -187,16 +133,6 @@
       "Color": [1.0, 1.0, 1.0],
       "Material": "adf5b8d9172b1465834bdfd0753402a6",
       "Size": [12.0, 1.0, 36.000004]
-    }
-  }, {
-    "id": 516,
-    "parent": 488,
-    "class": "Part",
-    "properties": {
-      "CFrame": [71.99999, -1.0, 22.000004, 0.0, 0.7071068, 0.0, 0.7071068],
-      "Color": [0.36862746, 0.85882354, 0.5803922],
-      "Material": "adf5b8d9172b1465834bdfd0753402a6",
-      "Size": [7.9999995, 1.0, 155.99997]
     }
   }, {
     "id": 497,
@@ -1587,52 +1523,16 @@
       "CFrame": [34.54716, 9.125, 0.9832659, 0.9702958, 0.0, 0.0, 0.2419219]
     }
   }, {
-    "id": 527,
-    "parent": 1,
-    "class": "UnionOperation",
-    "name": "Union",
-    "properties": {
-      "CFrame": [24.38402, 0.74322724, 49.400883, 0.0, 0.0, 0.0, 1.0],
-      "ChildData": "csg1 union 4 4.4864545 4.878166 2 1 Ball -2.8703327 2.5857995 1.0756836 0 0 0 1 4 4.4864545 4.878165 1 0 0 0 \"\" \"Part\" 0 Block 0 0 0 0 0 0 1 4 4.4864545 4.878165 0.64 0.64 0.64 0 \"\" \"Part\"",
-      "Size": [4.0, 4.4864545, 4.878166]
-    }
-  }, {
-    "id": 528,
-    "parent": 527,
-    "class": "LocalScript",
-    "name": "Spin",
-    "properties": {
-      "Source": "Scripts/Spin.client.luau"
-    }
-  }, {
-    "id": 530,
-    "parent": 1,
-    "class": "UnionOperation",
-    "name": "Union",
-    "properties": {
-      "CFrame": [45.125458, 0.7432275, 64.7172, 0.0, 0.0, 0.0, 1.0],
-      "ChildData": "csg1 union 4 4.4864545 4.878166 2 1 Ball -2.8703327 2.5857995 1.0756836 0 0 0 1 4 4.4864545 4.878165 1 0 0 0 \"\" \"Part\" 0 Block 0 0 0 0 0 0 1 4 4.4864545 4.878165 0.64 0.64 0.64 0 \"\" \"Part\"",
-      "Size": [4.0, 4.4864545, 4.878166]
-    }
-  }, {
-    "id": 531,
-    "parent": 530,
-    "class": "LocalScript",
-    "name": "Spin",
-    "properties": {
-      "Source": "Scripts/Spin.client.luau"
-    }
-  }, {
     "id": 5,
     "class": "Players"
   }, {
     "id": 6,
     "class": "Lighting",
     "properties": {
-      "Ambient": [0.0, 0.24313726, 1.0],
+      "Ambient": [0.49803922, 0.49803922, 0.49803922],
       "FogColor": [0.8117647, 0.7176471, 0.5764706],
       "FogEnd": 1000.0,
-      "OutdoorAmbient": [1.0, 0.0, 0.0],
+      "OutdoorAmbient": [0.0, 0.0, 0.0],
       "ShadowSoftness": 0.0,
       "SkyFog": 0.0
     }
@@ -1649,9 +1549,10 @@
     "parent": 6,
     "class": "DynamicSky",
     "properties": {
-      "SkyGradient": [[0.0, 0.6, 0.49803922, 0.49803922], [0.238, 0.83137256, 0.57254905, 0.57254905], [0.5, 0.9843137, 0.42352942, 0.42352942], [1.0, 0.9490196, 0.5294118, 0.5294118]],
       "StarCount": 3000,
-      "SunColor": [0.0, 0.1882353, 1.0]
+      "SunAngularSize": 17.0,
+      "SunHaloSize": 0.3636474609374999,
+      "SunHaloStrength": 2.7272705078125004
     }
   }, {
     "id": 8,
@@ -3077,38 +2978,6 @@
   }, {
     "id": 12,
     "class": "StarterGui"
-  }, {
-    "id": 540,
-    "parent": 12,
-    "class": "ScreenGui"
-  }, {
-    "id": 541,
-    "parent": 540,
-    "class": "ImageLabel",
-    "name": "Tongue 2",
-    "properties": {
-      "BackgroundColor3": [1.0, 1.0, 1.0],
-      "BackgroundTransparency": 1.0,
-      "BorderColor3": [0.0, 0.0, 0.0],
-      "BorderSizePixel": 0,
-      "Image": "d512c379f06827621d71ecba6fd484f2",
-      "Position": [0.0, 362, 0.0, 249],
-      "Size": [0.0, 319, 0.0, 400]
-    }
-  }, {
-    "id": 542,
-    "parent": 540,
-    "class": "ImageLabel",
-    "name": "Tongue",
-    "properties": {
-      "BackgroundColor3": [1.0, 1.0, 1.0],
-      "BackgroundTransparency": 1.0,
-      "BorderColor3": [0.0, 0.0, 0.0],
-      "BorderSizePixel": 0,
-      "Image": "fc8ce539f8bf34ca91e5efb638ec6be3",
-      "Position": [0.0, 900, 0.0, 375],
-      "Size": [0.0, 400, 0.0, 267]
-    }
   }, {
     "id": 13,
     "class": "StarterPlayer"
