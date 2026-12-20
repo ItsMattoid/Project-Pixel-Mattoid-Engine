@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [27.91974, 5.1700134, 64.5276, -0.00086238974, -0.99885714, 0.019807223, -0.043489397]
+      "CFrame": [4.522566, 12.208464, 72.57044, 0.09991741, 0.76494426, 0.12240458, -0.6244149]
     }
   }, {
     "id": 3,
@@ -117,7 +117,11 @@
     "parent": 529,
     "class": "Decal",
     "properties": {
-      "ColorMap": "d512c379f06827621d71ecba6fd484f2"
+      "ColorMap": "d512c379f06827621d71ecba6fd484f2",
+      "EmissiveMap": "d512c379f06827621d71ecba6fd484f2",
+      "EmissiveStrength": 94.15566406249998,
+      "Material": "4c6ececbabd580a1a137e5af0ac87c7d",
+      "ResampleMode": "Pixelated"
     }
   }, {
     "id": 265,
@@ -1601,6 +1605,7 @@
     "class": "Lighting",
     "properties": {
       "Ambient": [0.5019608, 0.5019608, 0.5019608],
+      "ExposureCompensation": -16.545458984375042,
       "FogColor": [0.8117647, 0.7176471, 0.5764706],
       "FogEnd": 1000.0,
       "OutdoorAmbient": [0.0, 0.0, 0.0],
