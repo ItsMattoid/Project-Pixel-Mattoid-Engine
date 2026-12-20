@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [14.505261, 10.2797365, 47.965908, -0.22571439, -0.44885403, -0.11828707, 0.85649943]
+      "CFrame": [5.4996448, 25.613115, 76.24091, 0.33905798, 0.6092869, 0.32277742, -0.64001864]
     }
   }, {
     "id": 3,
@@ -93,6 +93,24 @@
       "Color": [1.0, 1.0, 1.0],
       "Material": "eb434889a70c22dc8d5a801e0763ce67",
       "Size": [16.0, 1.0, 16.0]
+    }
+  }, {
+    "id": 529,
+    "parent": 488,
+    "class": "Part",
+    "properties": {
+      "CFrame": [29.371708, 4.191375, 78.12616, 0.0, 0.40673664, 0.0, 0.9135454],
+      "Color": [1.0, 1.0, 1.0],
+      "Material": "eb434889a70c22dc8d5a801e0763ce67",
+      "Size": [16.0, 11.38275, 10.519321]
+    }
+  }, {
+    "id": 532,
+    "parent": 529,
+    "class": "LocalScript",
+    "name": "Spin",
+    "properties": {
+      "Source": "Scripts/Spin.client.luau"
     }
   }, {
     "id": 265,
@@ -1541,6 +1559,32 @@
       "CFrame": [24.38402, 0.74322724, 49.400883, 0.0, 0.0, 0.0, 1.0],
       "ChildData": "csg1 union 4 4.4864545 4.878166 2 1 Ball -2.8703327 2.5857995 1.0756836 0 0 0 1 4 4.4864545 4.878165 1 0 0 0 \"\" \"Part\" 0 Block 0 0 0 0 0 0 1 4 4.4864545 4.878165 0.64 0.64 0.64 0 \"\" \"Part\"",
       "Size": [4.0, 4.4864545, 4.878166]
+    }
+  }, {
+    "id": 528,
+    "parent": 527,
+    "class": "LocalScript",
+    "name": "Spin",
+    "properties": {
+      "Source": "Scripts/Spin.client.luau"
+    }
+  }, {
+    "id": 530,
+    "parent": 1,
+    "class": "UnionOperation",
+    "name": "Union",
+    "properties": {
+      "CFrame": [45.125458, 0.7432275, 64.7172, 0.0, 0.0, 0.0, 1.0],
+      "ChildData": "csg1 union 4 4.4864545 4.878166 2 1 Ball -2.8703327 2.5857995 1.0756836 0 0 0 1 4 4.4864545 4.878165 1 0 0 0 \"\" \"Part\" 0 Block 0 0 0 0 0 0 1 4 4.4864545 4.878165 0.64 0.64 0.64 0 \"\" \"Part\"",
+      "Size": [4.0, 4.4864545, 4.878166]
+    }
+  }, {
+    "id": 531,
+    "parent": 530,
+    "class": "LocalScript",
+    "name": "Spin",
+    "properties": {
+      "Source": "Scripts/Spin.client.luau"
     }
   }, {
     "id": 5,
