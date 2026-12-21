@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [10.449884, 20.276834, 38.16062, 0.45492166, -0.47152674, -0.31172016, -0.688142]
+      "CFrame": [36.612705, 6.7774158, -7.171067, 0.06739939, -0.9253139, -0.19664593, -0.3171466]
     }
   }, {
     "id": 3,
@@ -1553,6 +1553,18 @@
       "SunAngularSize": 17.0,
       "SunHaloSize": 0.3636474609374999,
       "SunHaloStrength": 2.7272705078125004
+    }
+  }, {
+    "id": 530,
+    "parent": 6,
+    "class": "ShaderEffect",
+    "properties": {
+      "ShaderId": "cfc432cfafe8c395faa48ad4c114bff4"
+    },
+    "attributes": {
+      "size": {
+        "Number": 19.999999999999986
+      }
     }
   }, {
     "id": 8,
