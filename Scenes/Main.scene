@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [36.612705, 6.7774158, -7.171067, 0.06739939, -0.9253139, -0.19664593, -0.3171466]
+      "CFrame": [-15.780339, 18.034342, 34.92595, 0.21645685, -0.76172316, -0.31525162, -0.5230113]
     }
   }, {
     "id": 3,
@@ -93,6 +93,33 @@
       "Color": [1.0, 1.0, 1.0],
       "Material": "eb434889a70c22dc8d5a801e0763ce67",
       "Size": [16.0, 1.0, 16.0]
+    }
+  }, {
+    "id": 536,
+    "parent": 488,
+    "class": "Part",
+    "properties": {
+      "CFrame": [-31.25, 3.75, 40.0, 0.0, 0.0, 0.0, 1.0],
+      "Color": [1.0, 1.0, 1.0],
+      "Material": "eb434889a70c22dc8d5a801e0763ce67",
+      "Size": [6.4999995, 10.5, 8.0]
+    }
+  }, {
+    "id": 534,
+    "parent": 488,
+    "class": "Part",
+    "properties": {
+      "CFrame": [-28.5, 2.25, 40.0, 0.0, 0.0, 0.0, 1.0],
+      "Color": [1.0, 1.0, 1.0],
+      "Material": "eb434889a70c22dc8d5a801e0763ce67",
+      "Size": [16.0, 7.5, 16.0]
+    }
+  }, {
+    "id": 535,
+    "parent": 534,
+    "class": "Shader",
+    "properties": {
+      "ShaderId": "06c4b201f6b9fca2a668c29f1fc55843"
     }
   }, {
     "id": 265,
@@ -1553,18 +1580,6 @@
       "SunAngularSize": 17.0,
       "SunHaloSize": 0.3636474609374999,
       "SunHaloStrength": 2.7272705078125004
-    }
-  }, {
-    "id": 530,
-    "parent": 6,
-    "class": "ShaderEffect",
-    "properties": {
-      "ShaderId": "cfc432cfafe8c395faa48ad4c114bff4"
-    },
-    "attributes": {
-      "size": {
-        "Number": 19.999999999999986
-      }
     }
   }, {
     "id": 8,
