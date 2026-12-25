@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [20.27798, 8.863697, 24.997906, -0.110294335, -0.8895339, -0.3040953, 0.3226309]
+      "CFrame": [35.83522, 8.991086, 53.265614, 0.27898878, -0.10226081, -0.029893791, -0.95436597]
     }
   }, {
     "id": 3,
@@ -1537,6 +1537,21 @@
     "class": "LocalScript",
     "properties": {
       "Source": "Scripts/Spin.client.luau"
+    }
+  }, {
+    "id": 551,
+    "parent": 1,
+    "class": "Sound",
+    "name": "among-us-role-reveal-sound",
+    "properties": {
+      "CFrame": [24.718285, 6.0, 47.668667, 0.0, 0.0, 0.0, 1.0],
+      "Looped": true,
+      "PlaybackSpeed": 0.24545654296874997,
+      "Playing": true,
+      "RollOffMaxDistance": 22.4149112701416,
+      "RollOffMinDistance": 4.709449768066406,
+      "SoundId": "2c07b90aed282bdd9e6472993f6df3d3",
+      "Volume": 1.0
     }
   }, {
     "id": 5,
