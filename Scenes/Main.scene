@@ -12,7 +12,7 @@
     "parent": 1,
     "class": "Camera",
     "properties": {
-      "CFrame": [19.518051, 11.799959, 34.356976, -0.22755991, -0.52685237, -0.14888026, 0.8052813]
+      "CFrame": [16.354712, 18.939646, 40.10208, -0.18225226, 0.08066947, 0.015004962, 0.97982216]
     }
   }, {
     "id": 3,
@@ -1559,6 +1559,21 @@
   }, {
     "id": 542,
     "parent": 541,
+    "class": "LocalScript",
+    "properties": {
+      "Source": "Scripts/Spin.client.luau"
+    }
+  }, {
+    "id": 543,
+    "parent": 1,
+    "class": "Part",
+    "properties": {
+      "CFrame": [8.0, 1.5, -0.5, 0.0, 0.0, 0.0, 1.0],
+      "Size": [4.0, 4.0, 4.0]
+    }
+  }, {
+    "id": 544,
+    "parent": 543,
     "class": "LocalScript",
     "properties": {
       "Source": "Scripts/Spin.client.luau"
