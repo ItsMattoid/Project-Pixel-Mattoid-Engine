@@ -1,7 +1,7 @@
 local RunService = game:GetService("RunService")
 
 local part = script.Parent
-local rotationSpeed = 90 -- Degrees per second
+local rotationSpeed = 250
 
 RunService.Heartbeat:Connect(function(deltaTime)
     part.CFrame *= CFrame.Angles(
