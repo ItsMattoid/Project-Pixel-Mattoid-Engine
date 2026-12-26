@@ -54,7 +54,7 @@
     "Plugins/Path Rider/Assets/Icon.png": {"id": "8be76d4f82a53e74abe75cda225d4ce2", "size": 9059, "crc32": 4066720372, "added": 1797660505},
     "Plugins/Path Rider/init.luau": {"id": "7e720d167d4652efdd79bed0bf87b8b7", "size": 7447, "crc32": 1825369685, "added": 1797660485},
     "Plugins/Path Rider/plugin.toml": {"id": "09182ec3fa5404708bf5284f1df4ae9a", "size": 274, "crc32": 3672413622, "added": 1797660485},
-    "Scenes/Main.scene": {"id": "c5ad55458f0188e4d2277e765bd0ff6c", "size": 103628, "crc32": 1607599776, "added": 1797126382},
+    "Scenes/Main.scene": {"id": "c5ad55458f0188e4d2277e765bd0ff6c", "size": 103627, "crc32": 1152457022, "added": 1797126382},
     "Scripts/Animate.client.luau": {"id": "47707fb71e699572eb7cfe4e0d704ccb", "size": 6871, "crc32": 63860607, "added": 1797126524},
     "Scripts/ColorSwap.server.luau": {"id": "f6544af2708699865ea964887c65d878", "size": 1025, "crc32": 3520317656, "added": 1797126524},
     "Scripts/LocalScript.client.luau": {"id": "7baf6a73039fc3cda47ffb6c68767b52", "size": 22, "crc32": 2002868819, "added": 1798182438},
